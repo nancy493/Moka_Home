@@ -1,0 +1,8 @@
+# Archivos sensibles con credenciales y llaves API (nunca subir a GitHub)
+config/claves.php
+config/db.php
+
+# Archivos de sistema y logs locales
+.DS_Store
+Thumbs.db
+*.log

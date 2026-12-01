@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="210" height="60" role="img" aria-label="MokaHome">
+  <defs>
+    <linearGradient id="doradoMoka" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9B777" />
+      <stop offset="50%" stop-color="#A67C46" />
+      <stop offset="100%" stop-color="#8A6232" />
+    </linearGradient>
+  </defs>
+  
+  <path d="M168 33 L210 10 L236 24 L236 14 L245 14 L245 29 L252 33 L252 39 L210 17 L177 35 Z" fill="url(#doradoMoka)" />
+  
+  <text x="210" y="76" text-anchor="middle" font-family="&#39;Cormorant Garamond&#39;, Georgia, &#39;Times New Roman&#39;, serif" font-size="60" font-weight="700" fill="#2A1B14" letter-spacing="-0.5">MokaHome</text>
+  
+  <line x1="78" y1="100" x2="176" y2="100" stroke="#9C7A54" stroke-width="1.3" />
+  <line x1="244" y1="100" x2="342" y2="100" stroke="#9C7A54" stroke-width="1.3" />
+  
+  <ellipse cx="198" cy="100" rx="8" ry="11" fill="url(#doradoMoka)" />
+  <path d="M197 89 C194 96, 202 104, 198 111" stroke="#FAF6F0" stroke-width="1.6" fill="none" />
+  <path d="M210 99 L219 91 L228 99 L228 110 L210 110 Z" stroke="#8A6232" stroke-width="2.2" fill="none" />
+</svg>

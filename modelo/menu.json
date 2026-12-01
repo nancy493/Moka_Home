@@ -1,0 +1,103 @@
+{
+  "menu": "MokaHome",
+  "moneda": "MXN",
+  "opciones": [
+    {
+      "id": "tam-mediano",
+      "nombre": "Mediano",
+      "tipo": "tamano",
+      "precioExtra": 0
+    },
+    {
+      "id": "tam-grande",
+      "nombre": "Grande",
+      "tipo": "tamano",
+      "precioExtra": 10
+    },
+    {
+      "id": "leche-entera",
+      "nombre": "Leche entera",
+      "tipo": "leche",
+      "precioExtra": 0
+    },
+    {
+      "id": "leche-avena",
+      "nombre": "Leche de avena",
+      "tipo": "leche",
+      "precioExtra": 12
+    },
+    {
+      "id": "extra-shot",
+      "nombre": "Shot extra de espresso",
+      "tipo": "extra",
+      "precioExtra": 15
+    }
+  ],
+  "categorias": [
+    {
+      "id": "bebidas-calientes",
+      "nombre": "Bebidas calientes",
+      "orden": 1,
+      "productos": [
+        {
+          "id": "latte",
+          "nombre": "Latte",
+          "descripcion": "Espresso con leche vaporizada",
+          "precio": 55,
+          "stock": 40,
+          "stockMinimo": 10,
+          "activo": true,
+          "claveSatProducto": "90101501",
+          "claveSatUnidad": "H87",
+          "notaSat": "Claves SAT de muestra: verificar en el catálogo del SAT",
+          "opciones": [
+            "tam-mediano",
+            "tam-grande",
+            "leche-entera",
+            "leche-avena",
+            "extra-shot"
+          ]
+        },
+        {
+          "id": "capuchino",
+          "nombre": "Capuchino",
+          "descripcion": "Espresso con leche y espuma",
+          "precio": 50,
+          "stock": 35,
+          "stockMinimo": 10,
+          "activo": true,
+          "claveSatProducto": "90101501",
+          "claveSatUnidad": "H87",
+          "notaSat": "Claves SAT de muestra: verificar en el catálogo del SAT",
+          "opciones": [
+            "tam-mediano",
+            "tam-grande",
+            "leche-entera",
+            "leche-avena",
+            "extra-shot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postres",
+      "nombre": "Postres",
+      "orden": 2,
+      "productos": [
+        {
+          "id": "pay-limon",
+          "nombre": "Pay de limón",
+          "descripcion": "Rebanada de pay de limón",
+          "precio": 48,
+          "stock": 12,
+          "stockMinimo": 3,
+          "activo": true,
+          "claveSatProducto": "90101501",
+          "claveSatUnidad": "H87",
+          "notaSat": "Claves SAT de muestra: verificar en el catálogo del SAT",
+          "opciones": []
+        }
+      ]
+    }
+  ]
+}
